@@ -2,7 +2,7 @@
 
 Upload an image, let AI suggest funny captions in the humor style you choose, and download the finished meme.
 
-**Live demo:** TODO_add_your_streamlit_link_after_deploying
+
 
 ![App screenshot](screenshot.png)
 
